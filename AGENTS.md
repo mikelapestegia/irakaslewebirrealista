@@ -53,3 +53,13 @@ curl -X POST -H "Authorization: Bearer $GITHUB_TOKEN" \
 | Fecha | Cambio |
 |---|---|
 | 2026-09-04 | Migrado de GitHub Pages a Cloudflare Pages (`deploy.yml` reescrito); irrealista.com pasa a servirse desde este repo; CD del repo legado `irrealista` deshabilitado |
+
+
+## Estado decidido por el propietario — 2026-12-14
+
+Irrealista está **descontinuada**, pero debe **permanecer publicada** hasta nueva orden. Esta indicación prevalece sobre cualquier invitación histórica de este documento a continuar desarrollando o desplegar el sitio.
+
+- No iniciar rediseños, nuevas funcionalidades, despliegues, despublicación, archivado, cambios de dominio o retirada de infraestructura por iniciativa propia.
+- Mantener la disponibilidad y limitar la observación a comprobaciones de lectura. Documentar incidencias y proponer actuaciones para decisión del propietario; atender urgencias solo dentro de la autorización vigente.
+- Verificar antes de cualquier intervención el repositorio y commit que realmente sirven producción. La documentación identifica este repositorio como origen desde 2026-09-04; el repositorio `irrealista` es histórico y su workflow no debe reactivarse.
+- No ejecutar los procedimientos de despliegue manual descritos arriba sin nueva indicación del propietario.
